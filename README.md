@@ -38,7 +38,7 @@ O arquivo `settings.json` pode ser encontrado no diretório `~/.config/Code/User
 ls -l ~/.config/Code/User/settings.json
 ```
 
-Nele, será localizada a chave `latex-workshop.latex.tools`, que é um array de objetos JSON. Cada objeto representa um método de compilação. O método de compilação que será adicionado será o seguinte:
+Nele, será localizada a chave `latex-workshop.latex.tools`, que é um array de objetos JSON. Cada objeto representa um método de compilação. Será adicionado será o seguinte:
 
 ```json
 {
